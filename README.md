@@ -1,6 +1,7 @@
 # Cool EKS
 
-## Tools around EKS
+## Tools
+- [KubeStellar Console](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes management with real-time dashboards and EKS observability around EKS
 
 * [eksctl](https://eksctl.io/)
 * [kubectl-eks](https://github.com/surajincloud/kubectl-eks) plugin
